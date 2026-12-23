@@ -45,7 +45,7 @@ export default function Details({ params }) {
       <input name="guests" type="number" required min={p.minGuests} value={guests} onChange={(e) => setGuests(e.target.value)} className="input w-full" placeholder="Guests" />
       <textarea name="notes" className="textarea w-full" placeholder="Special requirements" />
       <p>Estimated total: <b>{(Number(guests) || 0) * p.pricePerPerson} BDT</b></p>
-      <button disabled={busy} className="btn btn-primary w-full">{busy ? 'Sending…' : 'Request booking'}</button>
+      <button disabled={busy} className="btn btn-primary w-full">{busy ? 'Sending…' : session ? 'Request booking' : 'Login to book'}</button>
     </form>
   </div>);
 }
