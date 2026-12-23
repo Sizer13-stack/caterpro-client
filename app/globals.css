@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@plugin "daisyui" { themes: false; }
+@plugin "daisyui/theme" {
+  name: "caterpro"; default: true; color-scheme: light;
+  --color-base-100: #fffaf2; --color-base-200: #f6eddf; --color-base-300: #e8dac2; --color-base-content: #2b2118;
+  --color-primary: #7a1f2b; --color-primary-content: #fff8ee;
+  --color-secondary: #3f5b3a; --color-secondary-content: #f7fbf4;
+  --radius-box: 1rem; --radius-field: .6rem;
+}
+h1, h2, h3 { font-family: Georgia, serif; }
